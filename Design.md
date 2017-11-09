@@ -9,7 +9,7 @@ The CuttingEdge.Logging framework includes the following features:
 <li>Extensibility through custom logging providers.</li>
 </ul>
 <h2>Design Highlights</h2>
-The following figure illustrates the design of the CuttingEdge.Logging framework. <br /><img title="cuttingedgeloggingdesign.gif" src="http://i3.codeplex.com/download?ProjectName=logging&amp;DownloadId=51634" alt="cuttingedgeloggingdesign.gif" />
+The following figure illustrates the design of the CuttingEdge.Logging framework. <br /><img title="cuttingedgeloggingdesign.gif" src="https://raw.githubusercontent.com/dotnetjunkie/cuttingedge.logging/master/docs/Documentation_cuttingedgeloggingdesign.gif" alt="cuttingedgeloggingdesign.gif" />
 <h2>Logging Fa&ccedil;ade</h2>
 The <a href="http://logging.cuttingedge.it/ReferenceLibrary/T_CuttingEdge_Logging_Logger.htm">Logger&nbsp;</a> class is a fa&ccedil;ade that sends log information to a configured logging provider. The <a href="http://logging.cuttingedge.it/ReferenceLibrary/T_CuttingEdge_Logging_Logger.htm">Logger</a> class has a collection of configured logging providers and has a default logging provider. All logging events are routed to the default logging provider, but clients can access the collection to use an alternative logging provider.
 <h2>Logging Providers</h2>
