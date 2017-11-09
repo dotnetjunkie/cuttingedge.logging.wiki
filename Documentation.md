@@ -1,9 +1,4 @@
 <div class="wikidoc"><div class=wikidoc>
-<h3>See also</h3>
-<ul>
-<li><a href="http://logging.codeplex.com/wikipage?title=Configuration&referringTitle=Documentation">CuttingEdge.Logging configuration examples</a></li>
-<li><a title="Using CuttingEdge.Logging with the Common.Logging façade" href="wikipage?title=Common.Logging">Using CuttingEdge.Logging with the Common.Logging fa&ccedil;ade</a></li>
-</ul>
 <h1>Design of CuttingEdge.Logging</h1>
 The CuttingEdge.Logging framework includes the following features:     
 <ul>
@@ -25,10 +20,4 @@ The default behavior of CuttingEdge.Logging is to let exceptions, caused by a fa
 While users of the framework can send logging information through convenient method overloads on the <a href="http://logging.cuttingedge.it/ReferenceLibrary/T_CuttingEdge_Logging_Logger.htm">Logger</a> class, logging providers work with a container for log information called <a href="http://logging.cuttingedge.it/ReferenceLibrary/T_CuttingEdge_Logging_LogEntry.htm">LogEntry</a>. While users can create <a href="http://logging.cuttingedge.it/ReferenceLibrary/T_CuttingEdge_Logging_LogEntry.htm">LogEntry</a> instances and send them to a logging provider, they will find the overload methods often more useful.
 <h2>ILogger interface</h2>
 All logging providers implement the <a href="http://logging.cuttingedge.it/ReferenceLibrary/T_CuttingEdge_Logging_ILogger.htm">ILogger</a> interface. While this interface isn&rsquo;t used in the main scenario&rsquo;s, the interface can be useful in system designs where code is not allowed to use the static <a href="http://logging.cuttingedge.it/ReferenceLibrary/T_CuttingEdge_Logging_Logger.htm">Logger</a> class, but use a logger instance as part of a given context. By passing a <a href="http://logging.cuttingedge.it/ReferenceLibrary/T_CuttingEdge_Logging_ILogger.htm">ILogger</a> interface, the caller can control and change the logged events, before he sends them to the underlying logger provider implementation.
-<h2>More information</h2>
-For more information about CuttingEdge.Logging, please visit the following links:     
-<ul>
-<li><a href="http://logging.codeplex.com/wikipage?title=Configuration&referringTitle=Documentation">CuttingEdge.Logging configuration examples</a> </li>
-<li><a href="http://logging.cuttingedge.it/ReferenceLibrary/">CuttingEdge.Logging Reference Library</a> </li>
-</ul>
 </div></div><div class="ClearBoth"></div>
